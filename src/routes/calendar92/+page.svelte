@@ -522,13 +522,13 @@
 
                 <div class="flex col-span-2 justify-center gap-1 mr-2" >
                 <BossCard image="/images/Bosses/Sprout_of_Wishing_SSS.webp" date="Dec 25" weather="Shield" bosspage="/boss?shieldsprout" />
-                <BossCard />
+                <BossCard image="/images/Bosses/Yae Kasumi.webp" date="Dec 28" weather="Shadow" bosspage="/boss?shadow-kasumi" />
                 </div>
 
                     <div class="flex col-span-3 justify-center gap-1 ml-2">
-                <BossCard />
-                <BossCard />
-                <BossCard  />
+                <BossCard image="/images/Bosses/SproutFake.png" date="Dec 29" />
+                <BossCard image="/images/Bosses/Paros.png" />
+                <BossCard image="/images/Bosses/Argent Knight Artemis (AKA).webp" />
                 </div>
 
 
