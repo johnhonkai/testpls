@@ -540,14 +540,14 @@
                 </div>
 
                 <div class="flex col-span-2 justify-center gap-1 mr-2" >
-                <BossCard />
-                <BossCard />
+                <BossCard image="/images/Bosses/Herrscher of Sentience.webp" date="Jan 1" weather="Lightning" bosspage="/boss?lighthos" />
+                <BossCard image="/images/Bosses/HOMU Emperor.webp" date="Jan 4" weather="Flux" bosspage="/boss?fluxhomu" />
                 </div>
 
                     <div class="flex col-span-3 justify-center gap-1 ml-2">
-                <BossCard />
-                <BossCard />
-                <BossCard  />
+                <BossCard image="/images/Bosses/Dominator of Wolves.webp" date="Jan 5" />
+                <BossCard image="/images/Bosses/Sampo.webp" />
+                <BossCard image="/images/Bosses/Hephaestus.webp" />
                 </div>
 
 

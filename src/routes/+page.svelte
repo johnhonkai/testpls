@@ -95,13 +95,13 @@
 
   function updatePatchTime() {
       const regionalStartDate = new Date('2026-10-23'); // Start date Regional Servers
-      const cnStartDate = new Date('2026-9-26');       // Start date CN Servers
+      const cnStartDate = new Date('2026-11-28');       // Start date CN Servers
 
       const currentWeekRegional = calculateWeek(regionalStartDate);
       const currentWeekCN = calculateWeek(cnStartDate);
 
       regionalServerInfo = `Current: v9.1 Week ${currentWeekRegional}`;
-      cnServerInfo = `Current: v9.1 Week ${currentWeekCN}`;
+      cnServerInfo = `Current: v9.2 Week ${currentWeekCN}`;
   }
 
   function calculateWeek(startDate: Date): number {
@@ -204,7 +204,7 @@
 
             <ul class="list-disc pl-5 text-sm text-slate-300 ">
               <li>{cnServerInfo}</li>
-              <li>v9.2 update is on 26 Nov</li>
+              <li>v9.3 update is on 28 Jan</li>
             </ul>            
           </div>
         </div>
@@ -214,16 +214,16 @@
       <div class="rounded-2xl border border-white/20 bg-gradient-to-b from-cyan-950 to-cyan-900 shadow-sm p-4">
         <div class="flex items-center gap-2 border-b border-white/10 pb-2 mb-3">
           <img src="/images/crystal.png" alt="Info Date Icon" class="w-6 h-6" />
-          <h2 class="text-lg font-semibold text-white tracking-tight">9.2 INFO DATE</h2>
+          <h2 class="text-lg font-semibold text-white tracking-tight">9.3 INFO DATE</h2>
         </div>
         <ul class="list-disc pl-5 text-sm text-slate-300 space-y-1">
-          <li>Valk Teaser & Reveal: 29 Oct</li>
-          <li>Beta v1 (Private): 30 Oct</li>
-          <li>Dev Video: 5 Nov</li>
-          <li>Beta v2: 6 Nov </li>
-          <li>Beta v3: 13 Nov</li>
-          <li>Livestream: 21 Nov</li>
-          <li>Patch Day: 26 Nov </li>
+          <li>Valk Teaser & Reveal: 31 Dec</li>
+          <li>Beta v1 (Private): 1 Jan</li>
+          <li>Dev Video: 7 Jan</li>
+          <li>Beta v2: 8 Jan </li>
+          <li>Beta v3: 15 Jan</li>
+          <li>Livestream: 23 Jan</li>
+          <li>Patch Day: 28 Jan </li>
          
         </ul>
         <p class="text-xs text-slate-400 mt-3">Note: Estimated Date</p>
@@ -307,6 +307,7 @@
   <div class="text-sm text-slate-300 space-y-4">
     {#each [
       { code: 'SPECIALTREATS', reward: '150 crystals' },
+      { code: 'SEEYOU2027', reward: '60 crystals' },
       { code: '5N2XTMXSQS', reward: '30 crystals' },
 
     ] as entry}

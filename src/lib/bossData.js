@@ -1,7 +1,7 @@
 
 export const weatherList = {
   lightning: [
-    {id: 'lightningsprout',name: 'Sprout of Wishing'},
+    {id: 'lightningsprout', name: 'Sprout of Wishing'},
     {id: 'lightningguaymas',name: 'Meteoroid: Guaymas'},
     {id: 'husk-hitcount',name: 'Husk (Hit ver)'},
     {id: 'lighttribunal',name: 'Cruising Tribunal'},
@@ -13,6 +13,7 @@ export const weatherList = {
     {id: 'lightrpc', name: 'RPC-6626'},
     {id: 'lightvita', name: "Vita - Sea's Depths"},
     {id: 'lightparos', name: "Meteoroid: Paros"},
+    {id: 'lighthos', name: "Herrscher of Sentience"},
 
   ],
   fire: [
@@ -366,6 +367,15 @@ export const bossData = {
       typeicon: "images/type/IconIMG.png", 
       bosspic: "images/Bosses/Husk - Existentialism.webp", 
     weather: "Lightning: Enemies take 50% more Lightning DMG, and 50% less Physical DMG.",	
+  },  
+  lighthos: {
+    name: 'Herrscher of Sentience', 
+      mechanics: 'Transition phase has high hitcount HP.', 
+      weakness: 'None', 
+      typeicon: "images/type/IconBIO.png", 
+      bosspic: "images/Bosses/Herrscher\ of\ Sentience.webp", 
+    weather: "Lightning: Enemies take 50% more Lightning DMG, and 50% less Physical DMG.",	
+     
   },  
   'husk-hitcount': {
     name: 'Husk (Hitcount ver)', 
