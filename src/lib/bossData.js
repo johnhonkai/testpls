@@ -48,7 +48,9 @@ export const weatherList = {
 
   ],
   oblivion: [
-    {id: 'obvhomu', name: 'Homu'}
+    {id: 'obvhomu', name: 'Homu'},
+    {id: 'obvtwins', name: 'Wardens of Tower'}
+
   ],
   blood:[
     {id: 'bloodsdmob', name: 'SD-Mech Swarm'}
@@ -529,6 +531,12 @@ export const bossData = {
       weakness: 'Phy / Lightning / Ice / Fire (M)', 
       typeicon: "images/type/IconNULL.webp", 
       bosspic: "images/Bosses/HOMU Emperor.webp", 
+      weather: "Stellar Crown: For every character in the team with Omniscient Star tag, team Total DMG +10%. When AR Rite of Oblivion is activated, team Total DMG +40%.", 
+  },
+    obvtwins: {
+      name: 'Wardens of Tower', 
+      typeicon: "images/type/IconNULL.webp", 
+      bosspic: "images/Bosses/Twins.png", 
       weather: "Stellar Crown: For every character in the team with Omniscient Star tag, team Total DMG +10%. When AR Rite of Oblivion is activated, team Total DMG +40%.", 
   },
   bloodsdmob: {

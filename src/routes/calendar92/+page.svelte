@@ -580,14 +580,14 @@
                 </div>
 
                 <div class="flex col-span-2 justify-center gap-1 mr-2" >
-                <BossCard />
-                <BossCard />
+                <BossCard image="/images/Bosses/Twins.png" date="Jan 15" weather="Oblivion" bosspage="/boss?obvtwins" />
+                <BossCard image="/images/Bosses/Kallen.webp" date="Jan 18" weather="Shield" bosspage="/boss?kallen" />
                 </div>
 
                     <div class="flex col-span-3 justify-center gap-1 ml-2">
-                <BossCard />
-                <BossCard />
-                <BossCard  />
+                <BossCard image="/images/Bosses/SproutFake.png" date="Jan 19" />
+                <BossCard image="/images/Bosses/Sa_SSS.webp" />
+                <BossCard image="/images/BossesMA/Deathly Doom.webp" />
                 </div>
 
 
@@ -601,7 +601,7 @@
                 </div>
 
                 <div class="flex col-span-2 justify-center gap-1 mr-2" >
-                <BossCard />
+                <BossCard image="/images/Bosses/Li Sushang.webp" date="Jan 22" weather="Paralyze" bosspage="/boss?sushang" />
                 <BossCard />
                 </div>
 
