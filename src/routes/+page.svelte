@@ -306,9 +306,8 @@
 
   <div class="text-sm text-slate-300 space-y-4">
     {#each [
-      { code: 'SPECIALTREATS', reward: '150 crystals' },
-      { code: 'SEEYOU2027', reward: '60 crystals' },
-      { code: '5N2XTMXSQS', reward: '30 crystals' },
+      { code: 'ZYI8UOJY6Z', reward: '100 crystals' },
+      { code: 'U1Q22ROUHR', reward: '30 crystals' },
 
     ] as entry}
       <div class="flex items-center justify-between gap-2">
