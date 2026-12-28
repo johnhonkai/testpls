@@ -97,6 +97,8 @@ export const weatherList = {
 
   shield: [
     {id: 'shieldsprout', name: 'Sprout of Wishing'},
+    {id: 'kallen', name: 'Kallen'},
+
   ],
 
   bleed: [
@@ -352,8 +354,16 @@ export const bossData = {
     weakness: 'Ice (L)', 
     typeicon: "images/type/IconBIO.png", 
     bosspic: "images/Bosses/Sprout_of_Wishing_SSS.webp", 
-    weather: "Fortified: Enemies take 45% more Crush DMG and Rupture DMG. Enemies are shielded but they take 40% more damage when their shields are broken.",	
+    weather: "Fortified: Enemies take 45% more Shatter DMG and Fracture DMG. Enemies are shielded but they take 40% more damage when their shields are broken.",	
   },  
+  kallen: {
+    name: 'Kallen', 
+    mechanics: '', 
+    weakness: 'Ice/Fire/Lightning (Immune) ', 
+    typeicon: "images/type/IconNULL.webp", 
+    bosspic: "images/Bosses/Kallen.webp", 
+    weather: "Fortified: Enemies take 45% more Shatter DMG and Fracture DMG. Enemies are shielded but they take 40% more damage when their shields are broken.",	
+  },    
   lightningguaymas: {
     name: 'Meteoroid: Guaymas', 
     mechanics: '', 
