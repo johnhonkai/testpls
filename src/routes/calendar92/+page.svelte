@@ -561,7 +561,7 @@
 
                 <div class="flex col-span-2 justify-center gap-1 mr-2" >
                 <BossCard image="/images/Bosses/Herrscher of the Void.webp" date="Jan 8" weather="Ignite" bosspage="/boss?ignitehov" />
-                <BossCard image="/images/Bosses/Assaka.webp" date="Jan 11" weather="Stellar" bosspage="/boss?stellarassaka" />
+                <BossCard image="/images/Bosses/Saha Assaka.webp" date="Jan 11" weather="Stellar" bosspage="/boss?stellarassaka" />
                 </div>
 
                     <div class="flex col-span-3 justify-center gap-1 ml-2">
